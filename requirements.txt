@@ -1,0 +1,10 @@
+pdfplumber
+faiss-cpu
+fastapi
+uvicorn[standard]
+python-dotenv
+requests
+numpy
+sentence-transformers
+transformers
+streamlit
